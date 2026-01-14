@@ -1,0 +1,13 @@
+.tieude{
+    text-align: center;
+    width: 100%;
+    height: 150px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    border: solid;
+    .h1{
+        background-color: #1efbff;
+        padding: 20px;
+        margin-top: 5px;
+    }
+}

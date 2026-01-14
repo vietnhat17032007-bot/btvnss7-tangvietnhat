@@ -1,0 +1,68 @@
+.tong{
+    width: 400px ;
+    height: 500px;
+    background-color: #f4f6f8;
+    font-family: cursive;
+    padding: 50px;
+    
+    .tong1{
+        width: 300px;
+        height: 400px;
+        background-color: #ffffff;
+        border-radius: 40px;
+        
+    }
+}
+
+.tieude{
+    background-color: #3bffef;
+    width: 300px;
+    height: 5cap;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    
+    .vanban{
+        text-align: center;
+        color: #000320;
+        padding-top: 25px;
+        font-weight: bold;
+        border-radius: 30px;
+        position: relative;
+
+        .hot{
+            position:absolute;
+            bottom: 20px;
+            background-color: red;
+            color: #ffffff;
+            border-radius: 25px;
+            width: 60px;
+            height: 30px;
+
+        }
+    }
+}
+.noidung{
+    padding-left: 10px;
+    .dichvu{
+        color: #65676f;
+        border-bottom: 1px solid #eeeeee;
+        padding: 5px;
+    }
+    .dichvu1{
+        color: #65676f;
+        padding: 5px;
+    }
+    .mau{
+        color: #16d630;
+    }
+}
+.bam{
+    text-align: center;
+    background-color: #00d9ff;
+    font-family: 'Times New Roman', Times, serif;
+    border: 0;
+    border-radius: 40px;
+    width: 250px;
+    margin-left: 25px;
+
+}

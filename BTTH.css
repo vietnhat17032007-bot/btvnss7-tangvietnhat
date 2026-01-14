@@ -1,0 +1,156 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.dau{
+    width: 1900px;
+    height: 600px;
+    background-color: #153f7d;
+    padding-left: 400px;
+    padding-top: 50px;
+}
+.gioithieu{
+    width: 200px;
+    height: 35px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 20px;
+    line-height: 35px;
+    text-align: center;
+}
+.h1{
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+}
+.vanban{
+    color: white;
+    line-height: 30px;
+    padding-top: 10px;
+}
+.dichvu{
+    padding-top: 20px;
+    line-height: 40px;
+    
+    .button1{
+        display: inline-block;
+        border: 0px ;
+        background-color: #1a73e8;
+        width: 120px;
+        height: 50px;
+        border-radius: 30px;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+    }
+    .button2{
+        display: inline-block;
+        border: 1px ;
+        background-color: #1a73e8;
+        width: 120px;
+        height: 50px;
+        border-radius: 30px;
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+        transition: background-color 0.4s, transform 0.4s;
+    
+        
+    }
+    .button2:hover{
+        background-color: #1f3c65;
+        transform: translatey(-4px);
+    }
+}
+.danhgia{
+    margin-top: 10px;
+}
+.danhgia1{
+    width: 200px;
+    height: 90px;
+    background-color: transparent;
+    border: 1px solid #4a6385;
+    border-radius: 20px;
+    text-align: left;
+    line-height: 40px;
+    padding-left: 20px;
+    color: white;
+    transition: 0.4s;
+    .h3{
+        font-size: 20px;
+        padding-top: 10px;
+    }
+    .vanban1{
+        color: #c7cdd6;
+        line-height: 1;
+    }
+    
+}
+.danhgia1:hover{
+    transform: translatey(-5px);
+}
+.than{
+    padding-left: 400px;
+}
+.h2{
+   padding-top: 50px;
+}
+.vanban2{
+    color: #4e5d74;
+    line-height: 50px;
+    font-size: 20px;
+}
+.quangcao{
+    width: 870px;
+    height: 250px;
+    border: 0.7px solid rgb(126, 126, 240);
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-bottom: 80px;
+    line-height: 30px;
+    padding-left: 20px;
+    transition: 0.4s;
+    position: relative;
+ 
+}
+.quangcao:hover{
+    transform: translatey(-5px);
+}
+.hot{
+    position: absolute;
+    left: 800px;
+    width: 45px;
+    height: 40px;
+    border: 1px solid blue;
+    border-radius: 20px;
+    line-height: 30px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #dfebfc;
+    color: #1a73e8;
+    transform: rotate(10deg);
+}
+.chitiet{
+    padding-top: 20px;
+}
+.vanban3{
+    color: #4e5d74;
+    font-size: 20px;
+    padding-left: 20px;
+}
+.gia{
+    font-weight: bold;
+    color: blue;
+    transition: 0.3s;
+}
+.gia:hover{
+    transform: translatex(3px);
+}
+.ket{
+    padding-left: 400px;
+}
+
+

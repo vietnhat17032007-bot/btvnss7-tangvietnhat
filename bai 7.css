@@ -1,0 +1,43 @@
+.tong{
+    margin: 0;
+    padding: 0;
+    background-color: pink;
+}
+.tong1{
+    background-color: white;
+    width: 400px;
+    height: 480px;
+    padding: 10px;
+    border: 1px solid black;
+    margin-left: 100px;
+    .tieude{
+        color: #0f766e;
+        text-align: center;
+    }
+    .noidung{
+        color: #0f766e;
+        font-weight: bold;
+        font-size: 20px;
+        .size{
+            width: 400px;
+            height: 25px;
+        }
+        .size1{
+            width: 390px;
+            height: 30px;
+        }
+        .size2{
+            text-align: left;
+            width: 400px;
+            height: 70px;
+        }
+    }
+    .ketluan{
+        background-color: #0f766e;
+        color: white;
+        width: 380px;
+        height: 30px;
+        border: 0;
+        padding-left: 20px;
+    }
+}

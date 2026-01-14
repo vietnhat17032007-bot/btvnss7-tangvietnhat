@@ -1,0 +1,45 @@
+.tong{
+    
+    width: 500px;
+    border: 1px solid ;
+    text-align: left;
+    margin: 0;
+    padding: 0;
+    .tieude{
+        color: #ff8f2e;
+    }
+    .tieude ul{
+        list-style: none;
+        font-size: 30px;
+        font-weight: bold;
+        padding-left: 10px;
+        
+    }
+    .tieude li::before{
+        content: "⭐";
+        margin-right: 5px;
+    }
+    .anh{
+        width: 500px;
+    }
+    .vanban{
+        padding-left: 10px;
+    }
+    
+    .vanban1{
+        font-weight: bold;
+        font-size: 25px;
+        
+    }
+    .vanban2{
+        color: #30ff29;
+        font-weight: bold;
+        font-size: 20px;
+        
+    }
+    .vanban3{
+        font-size: 20px;
+        font-weight: 100;
+        color: #7e94a9
+    }
+}
